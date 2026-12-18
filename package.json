@@ -1,0 +1,22 @@
+{
+  "name": "qa-test-algorithm",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:ecosystem": "playwright test tests/ecosystem.spec.ts --project=chromium",
+    "test:ecosystem:list": "playwright test tests/ecosystem.spec.ts --project=chromium --list",
+    "report:ecosystem": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.64.1",
+    "@types/node": "^26.6.5"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.9"
+  }
+}
